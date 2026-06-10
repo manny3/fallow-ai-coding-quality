@@ -1,0 +1,17 @@
+{
+  "name": "fallow-ai-coding-quality-slidev",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fallow × AI Coding 品質閘門｜15 分鐘教學簡報 (Slidev)",
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export",
+    "export-pdf": "slidev export --format pdf --output dist/fallow-ai-coding-quality.pdf"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.16.0",
+    "@slidev/theme-seriph": "^0.25.0"
+  }
+}
